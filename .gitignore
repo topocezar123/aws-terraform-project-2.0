@@ -1,0 +1,16 @@
+# Ignora folderul cu plugin-uri (e mare si inutil pe git)
+.terraform/
+
+# Ignora fisierele de stare (contin date sensibile!)
+*.tfstate
+*.tfstate.backup
+
+# Ignora variabilele secrete (daca ai avea)
+*.tfvars
+
+# Ignora fisierele de crash
+crash.log
+
+# Ignora cheile SSH daca le-ai pus in folder (doar ca precautie)
+*.pem
+*.ppk
